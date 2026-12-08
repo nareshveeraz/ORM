@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 8/12/26
 
 ## AIM
 To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
@@ -31,10 +31,37 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
+...
+models.py
+
+from django.db import models
+from django.contrib import admin
+
+class Student_DB(models.Model):
+    Student_name = models.CharField(max_length=30)
+    roll_no = models.IntegerField(primary_key=True)
+    department = models.CharField(max_length=20)
+    year = models.IntegerField()
+    email = models.CharField(max_length=50)
+
+class Student_DBAdmin(admin.ModelAdmin):
+    list_display = ["Student_name", "roll_no", "department",
+                    "year", "email"]
+
+admin.py
+
+from django.contrib import admin
+from .models import Student_DB, Student_DBAdmin
+
+admin.site.register(Student_DB, Student_DBAdmin)
+
 
 
 
 ## OUTPUT
+
+![alt text](<Screenshot 2026-12-05 205012.png>)
+
 
 
 
