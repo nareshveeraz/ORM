@@ -60,7 +60,8 @@ admin.site.register(Student_DB, Student_DBAdmin)
 
 ## OUTPUT
 
-![alt text](<Screenshot 2026-12-05 205012.png>)
+<img width="1672" height="941" alt="Django Admin Student Directory" src="https://github.com/user-attachments/assets/cdf00dbf-65f5-4977-b48c-2983a5762b8c" />
+
 
 
 
